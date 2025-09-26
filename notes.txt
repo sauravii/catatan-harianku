@@ -2,3 +2,5 @@ To do list hari ini :
 1. Workshop GitReady with LnT
 2. EESE week 2
 3. LAB Database
+4. Makan malam
+5. Tidur
